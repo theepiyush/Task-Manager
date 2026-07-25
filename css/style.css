@@ -1,0 +1,415 @@
+/* ===========================
+   Global Styles
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#eef2f7,#d9e8ff);
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    min-height:100vh;
+    padding:40px 20px;
+}
+
+/* ===========================
+   Container
+=========================== */
+
+.container{
+    width:100%;
+    max-width:900px;
+    background:#fff;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+/* ===========================
+   Header
+=========================== */
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:30px;
+}
+
+.header h1{
+    font-size:42px;
+    color:#222;
+}
+
+/* ===========================
+   Theme Button
+=========================== */
+
+#themeToggle{
+    background:#222;
+    color:#fff;
+}
+
+#themeToggle:hover{
+    background:#000;
+}
+
+/* ===========================
+   Form
+=========================== */
+
+#taskForm{
+    display:flex;
+    gap:12px;
+    margin-bottom:20px;
+}
+
+#taskInput{
+    flex:1;
+    padding:14px;
+    border:2px solid #ddd;
+    border-radius:8px;
+    font-size:17px;
+    outline:none;
+    transition:.3s;
+}
+
+#taskInput:focus{
+    border-color:#0d6efd;
+    box-shadow:0 0 8px rgba(13,110,253,.3);
+}
+
+#taskForm button{
+    background:#0d6efd;
+    color:#fff;
+}
+
+#taskForm button:hover{
+    background:#0b5ed7;
+}
+
+/* ===========================
+   Search
+=========================== */
+
+#searchTask{
+    width:100%;
+    padding:13px;
+    border:2px solid #ddd;
+    border-radius:8px;
+    margin-bottom:25px;
+    font-size:16px;
+    outline:none;
+}
+
+#searchTask:focus{
+    border-color:#0d6efd;
+}
+
+/* ===========================
+   Buttons
+=========================== */
+
+button{
+    border:none;
+    border-radius:8px;
+    padding:12px 20px;
+    cursor:pointer;
+    font-size:16px;
+    transition:.3s;
+}
+
+button:hover{
+    transform:translateY(-2px);
+}
+
+button:active{
+    transform:scale(.97);
+}
+
+/* ===========================
+   Filters
+=========================== */
+
+.filters{
+    display:flex;
+    justify-content:center;
+    gap:12px;
+    margin-bottom:25px;
+}
+
+.filters button{
+    background:#6c757d;
+    color:white;
+}
+
+.filters button.active{
+    background:#0d6efd;
+}
+
+.filters button:hover{
+    background:#495057;
+}
+
+/* ===========================
+   Statistics
+=========================== */
+
+.stats{
+    display:flex;
+    justify-content:space-between;
+    background:#f8f9fa;
+    padding:18px;
+    border-radius:10px;
+    margin-bottom:20px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+.stats span{
+    color:#0d6efd;
+}
+
+/* ===========================
+   Clear Button
+=========================== */
+
+#clearCompleted{
+    width:100%;
+    background:crimson;
+    color:white;
+    margin-bottom:25px;
+}
+
+#clearCompleted:hover{
+    background:darkred;
+}
+
+/* ===========================
+   Task List
+=========================== */
+
+#taskList{
+    list-style:none;
+}
+
+/* ===========================
+   Task Card
+=========================== */
+
+.task{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#f8f9fa;
+    padding:18px;
+    margin-bottom:15px;
+    border-radius:10px;
+    box-shadow:0 3px 10px rgba(0,0,0,.08);
+    animation:fadeIn .3s ease;
+    transition:.3s;
+}
+
+.task:hover{
+    transform:translateY(-3px);
+    box-shadow:0 8px 18px rgba(0,0,0,.15);
+}
+
+.task-left{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    flex:1;
+}
+
+.task span{
+    font-size:18px;
+}
+
+.task input[type="checkbox"]{
+    width:20px;
+    height:20px;
+    cursor:pointer;
+}
+
+.completed span{
+    text-decoration:line-through;
+    color:#888;
+}
+
+/* ===========================
+   Date
+=========================== */
+
+small{
+    display:block;
+    margin-top:6px;
+    color:#777;
+    font-size:13px;
+}
+
+/* ===========================
+   Buttons
+=========================== */
+
+.edit-btn{
+    background:orange;
+    color:white;
+    margin-right:10px;
+}
+
+.edit-btn:hover{
+    background:darkorange;
+}
+
+.delete-btn{
+    background:crimson;
+    color:white;
+}
+
+.delete-btn:hover{
+    background:darkred;
+}
+
+/* ===========================
+   Empty State
+=========================== */
+
+.empty-message{
+    text-align:center;
+    padding:40px;
+    color:#666;
+}
+
+/* ===========================
+   Footer
+=========================== */
+
+footer{
+    margin-top:30px;
+    text-align:center;
+    color:#666;
+    font-size:15px;
+}
+
+/* ===========================
+   Scrollbar
+=========================== */
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#0d6efd;
+    border-radius:10px;
+}
+
+/* ===========================
+   Animation
+=========================== */
+
+@keyframes fadeIn{
+
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media(max-width:768px){
+
+    .header{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .header h1{
+        text-align:center;
+    }
+
+    #taskForm{
+        flex-direction:column;
+    }
+
+    #taskForm button{
+        width:100%;
+    }
+
+    .filters{
+        flex-wrap:wrap;
+    }
+
+    .stats{
+        flex-direction:column;
+        gap:12px;
+        text-align:center;
+    }
+
+    .task{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:15px;
+    }
+
+    .edit-btn,
+    .delete-btn{
+        width:100%;
+        margin:0;
+    }
+
+    .edit-btn{
+        margin-bottom:10px;
+    }
+
+}
+/* Progress Bar */
+
+.progress-container{
+    width:100%;
+    height:10px;
+    background:#e5e5e5;
+    border-radius:20px;
+    overflow:hidden;
+    margin-bottom:20px;
+}
+
+#progressBar{
+    width:0%;
+    height:100%;
+    background:#0d6efd;
+    transition:width .4s ease;
+}
+
+/* Task Heading */
+
+.task-heading{
+    margin:20px 0 15px;
+    color:#333;
+    font-size:24px;
+}
+
+/* Footer */
+
+footer{
+    margin-top:30px;
+    text-align:center;
+    color:#666;
+    font-size:15px;
+}

@@ -1,0 +1,98 @@
+/* ===========================
+   Dark Theme
+=========================== */
+
+body.dark{
+    background:linear-gradient(135deg,#111827,#1f2937);
+}
+
+body.dark .container{
+    background:#2d3748;
+    color:#ffffff;
+}
+
+body.dark .header h1{
+    color:#ffffff;
+}
+
+/* Input */
+
+body.dark #taskInput,
+body.dark #searchTask{
+    background:#4a5568;
+    color:#ffffff;
+    border-color:#6b7280;
+}
+
+body.dark #taskInput::placeholder,
+body.dark #searchTask::placeholder{
+    color:#d1d5db;
+}
+
+/* Statistics */
+
+body.dark .stats{
+    background:#4a5568;
+    color:#ffffff;
+}
+
+body.dark .stats span{
+    color:#60a5fa;
+}
+
+/* Task Cards */
+
+body.dark .task{
+    background:#4a5568;
+}
+
+body.dark .task span{
+    color:#ffffff;
+}
+
+body.dark small{
+    color:#d1d5db;
+}
+
+/* Filter Buttons */
+
+body.dark .filters button{
+    background:#555;
+    color:#ffffff;
+}
+
+body.dark .filters button.active{
+    background:#0d6efd;
+}
+
+/* Theme Button */
+
+#themeToggle{
+    background:#222;
+    color:#ffffff;
+    border:none;
+    border-radius:8px;
+    padding:12px 20px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#themeToggle:hover{
+    background:#000;
+}
+
+/* Clear Completed Button */
+
+body.dark #clearCompleted{
+    background:#dc3545;
+}
+
+body.dark #clearCompleted:hover{
+    background:#b02a37;
+}
+
+/* Footer */
+
+body.dark footer{
+    color:#d1d5db;
+}
